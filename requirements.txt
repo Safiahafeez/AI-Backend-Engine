@@ -1,0 +1,13 @@
+# Runtime
+fastapi==0.168.1
+uvicorn==0.54.0
+sqlmodel==0.0.51
+SQLAlchemy==2.1.10
+pydantic==2.13.5
+pydantic-settings==2.16.4
+PyJWT==2.15.0
+python-multipart==0.0.32
+httpx==0.29.0
+
+# Testing (httpx is also required by FastAPI's TestClient)
+pytest==9.1.1

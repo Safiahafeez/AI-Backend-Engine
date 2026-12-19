@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform linux -- Python 3.13.18, pytest-9.1.1, pluggy-1.6.0
+rootdir: /home/claude/module8_project
+configfile: pytest.ini
+testpaths: tests
+plugins: anyio-4.15.1, platformdirs-4.13.5
+collected 125 items
+
+tests/test_auth.py ...................                                   [ 15%]
+tests/test_authorization.py .....                                        [ 19%]
+tests/test_documents.py .....................                            [ 36%]
+tests/test_errors.py ...........                                         [ 44%]
+tests/test_health.py .....                                               [ 48%]
+tests/test_jobs.py ................                                      [ 61%]
+tests/test_provider_reliability.py .....................                 [ 78%]
+tests/test_questions.py ...........                                      [ 87%]
+tests/test_rate_limit.py .........                                       [ 94%]
+tests/test_stream.py .......                                             [100%]
+
+============================= 125 passed in 5.86s ==============================
